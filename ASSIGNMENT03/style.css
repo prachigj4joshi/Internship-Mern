@@ -1,0 +1,337 @@
+/* 1. BASIC SETTINGS */
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+/* 2. HEADER */
+
+header {
+    background-color: #00334d;
+    color: white;
+    padding: 15px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* 3. LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    background-color: orange;
+    color: #00334d;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo h3 {
+    font-size: 18px;
+}
+
+.logo p {
+    font-size: 10px;
+}
+
+
+/* 4. NAVIGATION */
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+
+/* 5. WELCOME BANNER */
+
+.hero {
+    height: 350px;
+
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)
+    ), url("https://images.unsplash.com/photo-1562774053-701939374585?w=1400");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+
+/* 6. APPLY BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: orange;
+    color: #222;
+
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #ffb733;
+}
+
+
+/* 7. COURSES SECTION */
+
+.courses {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+/* 8. COURSE CONTAINER */
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* 9. COURSE CARDS */
+
+.course-card {
+    background-color: white;
+    padding: 25px 20px;
+
+    width: 33.33%;
+
+    border-radius: 10px;
+    border-bottom: 4px solid orange;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+/* 10. ADMISSION SECTION */
+
+.admission {
+    background-color: #e9eef2;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.admission h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+
+/* 11. ADMISSION FORM */
+
+.admission form {
+    background-color: white;
+
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 25px;
+
+    border-radius: 8px;
+    text-align: left;
+}
+
+
+/* 12. FORM LABELS */
+
+form label {
+    display: block;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+
+
+/* 13. INPUT FIELDS */
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 14px;
+}
+
+
+/* 14. SUBMIT BUTTON */
+
+form button {
+    width: 100%;
+
+    padding: 13px;
+
+    background-color: #003b5c;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    margin-top: 15px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #005580;
+}
+
+
+/* 15. FOOTER */
+
+footer {
+    background-color: #00334d;
+    color: white;
+
+    text-align: center;
+    padding: 25px 15px 0;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+
+/* 16. COPYRIGHT */
+
+.copyright {
+    border-top: 1px solid #456;
+
+    margin-top: 20px;
+    padding: 15px;
+
+    font-size: 12px;
+}
+
+
+/* 17. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+
+}
