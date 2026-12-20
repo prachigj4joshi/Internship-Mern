@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admission - Sunbeam</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #00509e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            width: 60%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #003366;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 18px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #00509e;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Admission Form</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="admission.html">Admission</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="registration.html">Register</a>
+</nav>
+
+<div class="container">
+
+    <h2>Apply for Admission</h2>
+
+    <form>
+
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number">
+
+        <label>Select Course:</label>
+
+        <select>
+            <option>Java Programming</option>
+            <option>Python Programming</option>
+            <option>Web Development</option>
+            <option>Data Science</option>
+        </select>
+
+        <label>Qualification:</label>
+        <input type="text" placeholder="Enter qualification">
+
+        <label>Address:</label>
+        <textarea rows="4" placeholder="Enter address"></textarea>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+</div>
+
+<footer>
+    Copyright © 2026 Sunbeam Institute
+</footer>
+
+</body>
+</html>
