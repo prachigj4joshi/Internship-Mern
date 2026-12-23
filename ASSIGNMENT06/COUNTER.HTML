@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Counter Application</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #eef2f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: white;
+            width: 550px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px gray;
+        }
+
+        h1 {
+            color: #222;
+        }
+
+        #count {
+            font-size: 60px;
+            font-weight: bold;
+            background-color: #eeeeee;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+            color: black;
+        }
+
+        button {
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .decrement {
+            background-color: red;
+        }
+
+        .increment {
+            background-color: green;
+        }
+
+        .reset {
+            background-color: gray;
+        }
+
+        /* Three example cards */
+
+        .examples {
+            display: flex;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .box {
+            flex: 1;
+            background-color: white;
+            padding: 15px 5px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #cccccc;
+        }
+
+        .box h2 {
+            font-size: 35px;
+            margin: 5px;
+        }
+
+        .box p {
+            font-size: 13px;
+            margin: 5px;
+        }
+
+        .positive {
+            color: green;
+        }
+
+        .negative {
+            color: red;
+        }
+
+        .zero {
+            color: black;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Counter Application</h1>
+
+        <!-- Counter display -->
+
+        <h2 id="count">0</h2>
+
+        <!-- Buttons -->
+
+        <button class="decrement" onclick="decrement()">
+            − Decrement
+        </button>
+
+        <button class="increment" onclick="increment()">
+            + Increment
+        </button>
+
+        <button class="reset" onclick="reset()">
+            ↻ Reset
+        </button>
+
+        <!-- Positive, Negative and Zero cards -->
+
+        <div class="examples">
+
+            <div class="box">
+                <h2 class="positive">5</h2>
+                <p>(Positive Value)</p>
+            </div>
+
+            <div class="box">
+                <h2 class="negative">-3</h2>
+                <p>(Negative Value)</p>
+            </div>
+
+            <div class="box">
+                <h2 class="zero">0</h2>
+                <p>(Zero Value)</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let count = 0;
+
+        let display = document.getElementById("count");
+
+        function increment() {
+
+            count++;
+
+            updateCounter();
+
+        }
+
+        function decrement() {
+
+            count--;
+
+            updateCounter();
+
+        }
+
+        function reset() {
+
+            count = 0;
+
+            updateCounter();
+
+        }
+
+        function updateCounter() {
+
+            display.innerHTML = count;
+
+            if (count > 0) {
+
+                display.style.color = "green";
+
+            }
+
+            else if (count < 0) {
+
+                display.style.color = "red";
+
+            }
+
+            else {
+
+                display.style.color = "black";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
