@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Sunbeam Institute</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #333;
+        }
+
+        header {
+            background: #082b59;
+            color: white;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ffb52e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #ffb52e;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #082b59, #1265a8);
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 50px 0;
+        }
+
+        .title {
+            text-align: center;
+            color: #082b59;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000015;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #1265a8;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffb52e;
+            color: #082b59;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #082b59;
+            color: white;
+        }
+
+        footer {
+            background: #082b59;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer a {
+            color: #ffb52e;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SUNBEAM <span>INSTITUTE</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Our Courses</h1>
+    <p>Choose the Right Course for Your Future</p>
+</section>
+
+<section class="container">
+
+    <h2 class="title">Our IT Programmes</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>PGCP-AC</h3>
+            <p>
+                Post Graduate Certificate Programme
+                in Advanced Computing.
+            </p>
+            <p><b>Field:</b> Software Development</p>
+            <a href="admission.html" class="btn">Apply Now</a>
+        </div>
+
+        <div class="card">
+            <h3>PGCP-MC</h3>
+            <p>
+                Post Graduate Certificate Programme
+                in Mobile Computing.
+            </p>
+            <p><b>Field:</b> Mobile Technologies</p>
+            <a href="admission.html" class="btn">Apply Now</a>
+        </div>
+
+        <div class="card">
+            <h3>PGCP-ESD</h3>
+            <p>
+                Post Graduate Certificate Programme
+                in Embedded Systems Design.
+            </p>
+            <p><b>Field:</b> Embedded Technology</p>
+            <a href="admission.html" class="btn">Apply Now</a>
+        </div>
+
+        <div class="card">
+            <h3>PGCP-BDA</h3>
+            <p>
+                Post Graduate Certificate Programme
+                in Big Data Analytics.
+            </p>
+            <p><b>Field:</b> Data Analytics</p>
+            <a href="admission.html" class="btn">Apply Now</a>
+        </div>
+
+        <div class="card">
+            <h3>PGCP-ITISS</h3>
+            <p>
+                Post Graduate Certificate Programme
+                in IT Infrastructure, Systems and Security.
+            </p>
+            <p><b>Field:</b> IT Infrastructure and Security</p>
+            <a href="admission.html" class="btn">Apply Now</a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Sunbeam Institute. All Rights Reserved.</p>
+    <br>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</footer>
+
+</body>
+</html>
