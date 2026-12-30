@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+</head>
+<body>
+    <script>
+        function onSearchClick(){
+            //Browser DOM manipulation
+            const mgSpan =document.getElementById("msg")
+            mgSpan.innerHTML="Searching the product..."
+        }
+    </script>
+    <header>
+        <h1>Online Shopping Application</h1>
+    </header>
+    <main>
+        <input type="text" id ="search"/>
+        <button onclick ="onSearchClick()">Search</button><br><br/>
+        <span id ="msg"></span>
+
+    </main>
+    <footer>
+        <h5>copyright(c) 2026-27 -Prachi Joshi</h5>
+    </footer>
+</body>
+</html>
